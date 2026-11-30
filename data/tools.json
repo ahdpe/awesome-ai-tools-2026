@@ -701,6 +701,17 @@
       "api": true
     },
     {
+      "name": "Nor Canvas",
+      "url": "https://norcanvas.com/",
+      "category": "image",
+      "description_en": "Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos.",
+      "description_ru": "Хостинговая среда с бесконечным холстом для генерации, соединения и рекомбинации изображений, текста и коротких видео.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": false,
+      "api": false
+    },
+    {
       "name": "Sora",
       "url": "https://openai.com/sora/",
       "category": "video",
