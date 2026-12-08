@@ -701,6 +701,17 @@
       "api": true
     },
     {
+      "name": "FrameSprite",
+      "url": "https://www.framesprite.com/",
+      "category": "image",
+      "description_en": "AI sprite sheet generator and 2D game asset tools with character animations and free browser utilities.",
+      "description_ru": "ИИ-генератор спрайт-листов и 2D-ассетов для игр с анимацией персонажей и браузерными инструментами.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": false,
+      "api": false
+    },
+    {
       "name": "Sora",
       "url": "https://openai.com/sora/",
       "category": "video",
