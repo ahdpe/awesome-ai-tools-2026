@@ -5,7 +5,7 @@
 **A curated, practical guide to AI tools that are genuinely useful in 2026.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-80-2ea44f)](#catalog)
+[![Tools](https://img.shields.io/badge/tools-81-2ea44f)](#catalog)
 [![Last updated](https://img.shields.io/badge/last%20updated-2026--07--14-0969da)](#maintenance)
 [![Stars](https://img.shields.io/github/stars/ahdpe/awesome-ai-tools-2026?style=flat&logo=github)](https://github.com/ahdpe/awesome-ai-tools-2026/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
@@ -17,7 +17,7 @@
   <strong>English</strong> · <a href="README.ru.md">Русская версия</a>
 </p>
 
-> 80 tools across 10 categories. Every entry links to an official project or product page. No affiliate links and no paid placement.
+> 81 tools across 10 categories. Every entry links to an official project or product page. No affiliate links and no paid placement.
 
 This is a selective guide, not a dump of every product with “AI” in its name. It is designed to help people quickly find a sensible starting point and understand the tradeoffs before opening ten tabs.
 
@@ -44,7 +44,7 @@ These are useful starting points, not universal winners:
 - [Local AI & Inference (8)](#local)
 - [RAG, Search & Knowledge (8)](#rag)
 - [Evaluation & Observability (8)](#evaluation)
-- [Image & Design (8)](#image)
+- [Image & Design (9)](#image)
 - [Video & Avatars (7)](#video)
 - [Voice, Audio & Music (7)](#audio)
 - [Model APIs & Platforms (9)](#platforms)
@@ -172,6 +172,7 @@ Image generation, editing, design assistance, and visual workflows.
 | **[FLUX](https://blackforestlabs.ai/)** | Black Forest Labs image models available through APIs and selected open weights. | Mixed | Mixed | Yes | Yes |
 | **[ComfyUI](https://www.comfy.org/)** | Node-based open workflow system for local image and generative media models. | Open source | Open | Yes | Yes |
 | **[Invoke](https://invoke.ai/)** | Professional creative engine for controlled image generation, workflows, and team use. | Open source | Mixed | Yes | Yes |
+| **[FrameSprite](https://www.framesprite.com/)** | AI sprite sheet generator and 2D game asset tools with character animations and free browser utilities. | Free tier | Closed | No | No |
 
 <a id="video"></a>
 
