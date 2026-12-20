@@ -68,6 +68,7 @@ General-purpose assistants, answer engines, and tools for working with sources.
 | **[Microsoft Copilot](https://copilot.microsoft.com/)** | Consumer and workplace assistant connected to Microsoft's productivity ecosystem. | Free tier | Closed | No | No |
 | **[NotebookLM](https://notebooklm.google.com/)** | Source-grounded notebooks for summaries, questions, study guides, and audio overviews. | Free tier | Closed | No | No |
 | **[Le Chat](https://chat.mistral.ai/)** | Mistral's multilingual assistant for chat, documents, search, and enterprise work. | Free tier | Closed | No | Yes |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | - |
 
 <a id="coding"></a>
 
