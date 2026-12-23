@@ -4,7 +4,7 @@
 
 ## Top-level fields
 
-- `last_updated`: ISO date of the latest full catalog review.
+- `last_updated`: ISO date of the latest catalog update. Individual products may have been reviewed earlier.
 - `categories`: ordered category definitions in English and Russian.
 - `tools`: ordered tool entries. Their order within a category is editorial, not a ranking.
 
@@ -36,7 +36,9 @@ Use `true` when an official developer API or SDK is documented. Browser automati
 
 ## Updating the catalog
 
-After changing `tools.json`, regenerate and validate:
+In the introductory sections of both templates, use `[[Tool name]]` to link to a tool by its exact catalog name. The generator inserts its current URL and rejects unknown names.
+
+After changing `tools.json` or the templates, regenerate and validate:
 
 ```bash
 python3 scripts/generate_readme.py

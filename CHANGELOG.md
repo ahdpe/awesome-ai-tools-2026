@@ -4,34 +4,44 @@ All notable catalog and maintenance changes are documented here.
 
 ## [Unreleased]
 
-## [2026-10-18] Catalog review
+## [2026-12-23] Catalog refresh
 
-### Added
+The catalog now covers 95 tools in 10 categories. This update includes the October review and a December verification of product changes.
 
-- Coding: Google Antigravity, OpenCode.
-- Agents & automation: Claude Agent SDK, n8n.
-- RAG & search: Exa, Tavily.
-- Evaluation: Braintrust.
-- Image: Gemini Image (Nano Banana), GPT Image.
-- Audio: AssemblyAI.
-- Platforms: Google Vertex AI, Amazon Bedrock, DeepSeek API.
+### Choosing tools
+
+- Compare options for nine tasks and follow an example for searching recordings and PDFs locally.
+- Generate recommendation links from the same data as both catalog tables.
+- Add Elicit, Docling, Browser Use, Screenpipe, whisper.cpp and LiteLLM.
+- Update [Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/), [Mistral Vibe](https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe) and the [Gemini platform](https://docs.cloud.google.com/gemini/platform/name-changes) while keeping their previous names searchable.
+- Correct the [Phoenix license](https://github.com/Arize-ai/phoenix/blob/main/LICENSE), [Codex local model support](https://learn.chatgpt.com/docs/cli/reference) and SDK availability for several coding tools.
+
+### Other additions from the October review
+
+- Google Antigravity and OpenCode for coding.
+- Claude Agent SDK and n8n for automation.
+- Exa and Tavily for search, and Braintrust for evaluation.
+- Gemini Image (Nano Banana), GPT Image and AssemblyAI for media.
+- Google Cloud Gemini platform (formerly Vertex AI), Amazon Bedrock and DeepSeek API for model access.
 
 ### Changed
 
-- Microsoft AutoGen replaced by its successor, Microsoft Agent Framework; AutoGen is in maintenance mode.
-- Mistral AI La Plateforme renamed to Mistral AI Studio.
-- Claude Code and Anthropic API links moved to `code.claude.com` and `platform.claude.com`; the Claude Code description now covers IDE, desktop, and web.
-- FLUX links to `bfl.ai` and describes the FLUX.2 lineup.
+- Microsoft Agent Framework replaces Microsoft AutoGen.
+- Mistral AI La Plateforme renamed to Mistral Studio.
+- Claude Code and Anthropic API links moved to `code.claude.com` and `platform.claude.com`.
+- FLUX links to `bfl.ai` and distinguishes hosted and local options.
 - Invoke relabeled as a community-maintained open-source project after its hosted service closed.
-- Aider and W&B Weave descriptions note slowed development and CoreWeave ownership.
-- Windsurf replaced by Devin Desktop after the rebrand.
+- Update Aider and W&B Weave descriptions.
 
 ### Removed
 
-- Sora: the app closed in April 2026 and the API in September 2026.
-- Roo Code: the extension, cloud, and router were discontinued in May 2026.
-- Continue: acquired by Cursor; the repository has been read-only since June 2026.
-- Udio: downloads were disabled after the label settlements, and the licensed relaunch is a closed platform.
+- [Sora](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) and [Roo Code](https://github.com/RooCodeInc/Roo-Code-Docs/blob/main/docs/sunset.md) were discontinued.
+- [Continue](https://github.com/continuedev/continue) is read-only and no longer maintained.
+- [Udio](https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership) was dropped from the shortlist because downloads were disabled.
+
+## [2026-08-31]
+
+- Replace Windsurf with Devin Desktop after the rebrand.
 
 ## [2026-07-14] Initial release
 
