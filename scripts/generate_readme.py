@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -152,6 +153,15 @@ def render_readme(locale: str, data: dict | None = None) -> str:
     data = data or load_data()
     locale_config = LOCALES[locale]
     template = locale_config["template"].read_text(encoding="utf-8")
+    urls = {tool["name"]: tool["url"] for tool in data["tools"]}
+
+    def tool_link(match: re.Match) -> str:
+        name = match.group(1)
+        if name not in urls:
+            raise ValueError(f"Unknown tool in {locale} template: {name}")
+        return f"[{name}]({urls[name]})"
+
+    template = re.sub(r"\[\[([^\]\n]+)\]\]", tool_link, template)
     toc, catalog = build_catalog(data, locale)
     rendered = (
         template.replace("{{TOOL_COUNT}}", str(len(data["tools"])))

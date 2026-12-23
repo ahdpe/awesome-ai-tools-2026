@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-07-14",
+  "last_updated": "2026-12-23",
   "categories": [
     {
       "id": "assistants",
@@ -119,7 +119,7 @@
     },
     {
       "name": "Microsoft Copilot",
-      "url": "https://copilot.microsoft.com/",
+      "url": "https://copilot.com/",
       "category": "assistants",
       "description_en": "Consumer and workplace assistant connected to Microsoft's productivity ecosystem.",
       "description_ru": "Пользовательский и рабочий ассистент в экосистеме продуктов Microsoft.",
@@ -129,25 +129,36 @@
       "api": false
     },
     {
-      "name": "NotebookLM",
-      "url": "https://notebooklm.google.com/",
+      "name": "Gemini Notebook",
+      "url": "https://notebook.google.com/",
       "category": "assistants",
-      "description_en": "Source-grounded notebooks for summaries, questions, study guides, and audio overviews.",
-      "description_ru": "Блокноты на основе ваших источников: сводки, вопросы, учебные материалы и аудиообзоры.",
+      "description_en": "Ask questions about your sources and trace answers to cited passages. Formerly NotebookLM. API for business accounts.",
+      "description_ru": "Ответы со ссылками на фрагменты ваших документов и аудиообзоры. Раньше назывался NotebookLM. API для бизнеса.",
       "access": "Free tier",
       "source": "Closed",
       "local": false,
-      "api": false
+      "api": true
     },
     {
-      "name": "Le Chat",
-      "url": "https://chat.mistral.ai/",
+      "name": "Elicit",
+      "url": "https://elicit.com/",
       "category": "assistants",
-      "description_en": "Mistral's multilingual assistant for chat, documents, search, and enterprise work.",
-      "description_ru": "Многоязычный ассистент Mistral для чатов, документов, поиска и корпоративных задач.",
+      "description_en": "Find research papers, screen abstracts and compare study results in a table.",
+      "description_ru": "Поиск научных статей, отбор по аннотациям и сравнение результатов исследований в таблице.",
       "access": "Free tier",
       "source": "Closed",
       "local": false,
+      "api": true
+    },
+    {
+      "name": "Mistral Vibe",
+      "url": "https://chat.mistral.ai/",
+      "category": "assistants",
+      "description_en": "Mistral’s assistant for documents and apps, formerly Le Chat. Vibe Code can use a locally served model.",
+      "description_ru": "Ассистент Mistral для работы с документами и приложениями. Ранее Le Chat. В Vibe Code можно подключить локальную модель.",
+      "access": "Free tier",
+      "source": "Mixed",
+      "local": true,
       "api": true
     },
     {
@@ -159,25 +170,25 @@
       "access": "Free tier",
       "source": "Closed",
       "local": false,
-      "api": false
+      "api": true
     },
     {
       "name": "Cursor",
-      "url": "https://www.cursor.com/",
+      "url": "https://cursor.com/",
       "category": "coding",
       "description_en": "AI-first code editor for repository-aware edits, chat, and agentic development.",
       "description_ru": "AI-редактор для работы с репозиторием, правок, чата и агентной разработки.",
       "access": "Free tier",
       "source": "Closed",
       "local": false,
-      "api": false
+      "api": true
     },
     {
       "name": "Devin Desktop",
       "url": "https://devin.ai/desktop",
       "category": "coding",
-      "description_en": "The new name for Windsurf: an agent command center with the full IDE, terminal workflows, and multi-agent management.",
-      "description_ru": "Новое название Windsurf: центр управления агентами с полноценной IDE, терминалом и поддержкой нескольких агентов.",
+      "description_en": "Run multiple coding agents, review changes and use a terminal in one IDE. Formerly Windsurf.",
+      "description_ru": "Среда разработки с терминалом для запуска нескольких агентов и проверки их правок. Ранее Windsurf.",
       "access": "Free tier",
       "source": "Closed",
       "local": false,
@@ -185,23 +196,34 @@
     },
     {
       "name": "Claude Code",
-      "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "url": "https://code.claude.com/docs/en/overview",
       "category": "coding",
-      "description_en": "Terminal coding agent for understanding repositories, editing code, and running development tasks.",
-      "description_ru": "Терминальный агент для изучения репозиториев, изменения кода и выполнения задач разработки.",
+      "description_en": "Explore repositories, edit files and run tests in the terminal, IDE, desktop app or browser.",
+      "description_ru": "Поиск по коду, правки файлов и запуск тестов в терминале, IDE, приложении или браузере.",
       "access": "Paid",
       "source": "Closed",
       "local": false,
-      "api": false
+      "api": true
     },
     {
       "name": "OpenAI Codex",
       "url": "https://openai.com/codex/",
       "category": "coding",
-      "description_en": "Coding agent for parallel tasks, implementation, review, refactoring, and repository work.",
-      "description_ru": "Агент для параллельных задач, разработки, ревью, рефакторинга и работы с репозиториями.",
+      "description_en": "Delegate coding tasks, review changes and run tests. The CLI also supports local models with `--oss`.",
+      "description_ru": "Разработка, проверка изменений и запуск тестов. В командной строке флаг `--oss` позволяет выбрать локальную модель.",
       "access": "Free tier",
       "source": "Mixed",
+      "local": true,
+      "api": true
+    },
+    {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/",
+      "category": "coding",
+      "description_en": "Delegate coding tasks to parallel agents and review their plans, edits and browser tests.",
+      "description_ru": "Параллельная работа нескольких агентов над кодом с проверкой планов, правок и тестов в браузере.",
+      "access": "Free tier",
+      "source": "Closed",
       "local": false,
       "api": true
     },
@@ -209,23 +231,23 @@
       "name": "Aider",
       "url": "https://aider.chat/",
       "category": "coding",
-      "description_en": "Open-source terminal pair programmer with Git-aware edits and broad model support.",
-      "description_ru": "Открытый терминальный напарник с Git-правками и поддержкой разных моделей.",
+      "description_en": "Edit files from the terminal with a local or hosted model and review each change in Git.",
+      "description_ru": "Правки файлов из терминала с помощью локальной или облачной модели с проверкой изменений в Git.",
       "access": "Open source",
       "source": "Open",
       "local": true,
       "api": false
     },
     {
-      "name": "Continue",
-      "url": "https://www.continue.dev/",
+      "name": "OpenCode",
+      "url": "https://opencode.ai/",
       "category": "coding",
-      "description_en": "Open coding assistant platform for IDE chat, autocomplete, agents, and custom models.",
-      "description_ru": "Открытая платформа для IDE-чата, автодополнения, агентов и собственных моделей.",
+      "description_en": "Switch between hosted and local models for coding in a terminal or desktop app, or control the agent through its SDK.",
+      "description_ru": "Агент для работы с кодом в терминале и приложении. Поддерживает облачные и локальные модели и управление через SDK.",
       "access": "Open source",
-      "source": "Mixed",
+      "source": "Open",
       "local": true,
-      "api": false
+      "api": true
     },
     {
       "name": "Cline",
@@ -236,18 +258,7 @@
       "access": "Open source",
       "source": "Open",
       "local": true,
-      "api": false
-    },
-    {
-      "name": "Roo Code",
-      "url": "https://roocode.com/",
-      "category": "coding",
-      "description_en": "Open-source coding agent with specialized modes, model choice, and extensible workflows.",
-      "description_ru": "Открытый агент для программирования со специализированными режимами и выбором моделей.",
-      "access": "Open source",
-      "source": "Open",
-      "local": true,
-      "api": false
+      "api": true
     },
     {
       "name": "LangChain",
@@ -283,8 +294,19 @@
       "api": true
     },
     {
+      "name": "Claude Agent SDK",
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "category": "agents",
+      "description_en": "Use Claude Code tools and permissions in Python or TypeScript agents with MCP integrations.",
+      "description_ru": "Инструменты Claude Code, управление разрешениями и интеграции MCP для агентов на Python и TypeScript.",
+      "access": "Usage-based",
+      "source": "Mixed",
+      "local": false,
+      "api": true
+    },
+    {
       "name": "Google Agent Development Kit",
-      "url": "https://google.github.io/adk-docs/",
+      "url": "https://adk.dev/",
       "category": "agents",
       "description_en": "Google's open toolkit for building, evaluating, and deploying modular agents.",
       "description_ru": "Открытый набор Google для создания, оценки и развертывания модульных агентов.",
@@ -306,7 +328,7 @@
     },
     {
       "name": "CrewAI",
-      "url": "https://www.crewai.com/",
+      "url": "https://crewai.com/",
       "category": "agents",
       "description_en": "Framework and platform for role-based agent crews and automated workflows.",
       "description_ru": "Фреймворк и платформа для команд ролевых агентов и автоматизированных процессов.",
@@ -316,11 +338,11 @@
       "api": true
     },
     {
-      "name": "Microsoft AutoGen",
-      "url": "https://microsoft.github.io/autogen/stable/",
+      "name": "Microsoft Agent Framework",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/",
       "category": "agents",
-      "description_en": "Event-driven framework for conversational and scalable multi-agent applications.",
-      "description_ru": "Событийный фреймворк для диалоговых и масштабируемых мультиагентных приложений.",
+      "description_en": "Microsoft's open SDK for agents and multi-agent workflows in Python and .NET, the successor to AutoGen and Semantic Kernel.",
+      "description_ru": "Открытый SDK Microsoft для агентов и мультиагентных процессов на Python и .NET, преемник AutoGen и Semantic Kernel.",
       "access": "Open source",
       "source": "Open",
       "local": true,
@@ -328,7 +350,7 @@
     },
     {
       "name": "PydanticAI",
-      "url": "https://ai.pydantic.dev/",
+      "url": "https://pydantic.dev/docs/ai/overview/",
       "category": "agents",
       "description_en": "Typed Python agent framework with structured outputs, tools, validation, and model portability.",
       "description_ru": "Типизированный Python-фреймворк с инструментами, валидацией и структурированными результатами.",
@@ -345,6 +367,28 @@
       "description_ru": "Визуальная платформа для AI-процессов, RAG-приложений, агентов и управления моделями.",
       "access": "Free tier",
       "source": "Source available",
+      "local": true,
+      "api": true
+    },
+    {
+      "name": "n8n",
+      "url": "https://n8n.io/",
+      "category": "agents",
+      "description_en": "Build visual workflows with triggers and AI steps. Self-host the free Community Edition or use paid hosting.",
+      "description_ru": "Визуальная сборка сценариев с триггерами и AI. Бесплатную Community Edition можно установить на свой сервер. Облако платное.",
+      "access": "Free tier",
+      "source": "Source available",
+      "local": true,
+      "api": true
+    },
+    {
+      "name": "Browser Use",
+      "url": "https://github.com/browser-use/browser-use",
+      "category": "agents",
+      "description_en": "Automate browser tasks in Python using a local or hosted browser and a model of your choice.",
+      "description_ru": "Автоматизация действий в локальном или облачном браузере на Python с выбором модели.",
+      "access": "Open source",
+      "source": "Mixed",
       "local": true,
       "api": true
     },
@@ -416,7 +460,7 @@
     },
     {
       "name": "Jan",
-      "url": "https://jan.ai/",
+      "url": "https://www.jan.ai/",
       "category": "local",
       "description_en": "Open-source desktop assistant for private local models and optional cloud providers.",
       "description_ru": "Открытый настольный ассистент для приватных локальных и дополнительных облачных моделей.",
@@ -514,6 +558,28 @@
       "api": true
     },
     {
+      "name": "Exa",
+      "url": "https://exa.ai/",
+      "category": "rag",
+      "description_en": "Web search API built for AI applications, with semantic search, page contents, and research endpoints.",
+      "description_ru": "API веб-поиска для AI-приложений с семантическим поиском, получением содержимого страниц и исследовательскими запросами.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": false,
+      "api": true
+    },
+    {
+      "name": "Tavily",
+      "url": "https://www.tavily.com/",
+      "category": "rag",
+      "description_en": "Search the web, retrieve page content and crawl sites from an agent through one API.",
+      "description_ru": "Поиск в интернете, извлечение текста страниц и обход сайтов через единый API для агентов.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": false,
+      "api": true
+    },
+    {
       "name": "Unstructured",
       "url": "https://unstructured.io/",
       "category": "rag",
@@ -525,11 +591,44 @@
       "api": true
     },
     {
+      "name": "Docling",
+      "url": "https://github.com/docling-project/docling",
+      "category": "rag",
+      "description_en": "Convert PDFs and scans to Markdown or JSON locally, preserving tables and reading order.",
+      "description_ru": "Локальное преобразование PDF и сканов в Markdown или JSON с распознаванием таблиц и порядка чтения.",
+      "access": "Open source",
+      "source": "Open",
+      "local": true,
+      "api": true
+    },
+    {
+      "name": "Screenpipe",
+      "url": "https://github.com/screenpipe/screenpipe",
+      "category": "rag",
+      "description_en": "Search recorded screen activity and audio via a local API. Cloud integrations can send data off device.",
+      "description_ru": "Поиск по записям экрана и звука через локальный API. Облачные интеграции могут передавать данные за пределы устройства.",
+      "access": "Mixed",
+      "source": "Source available",
+      "local": true,
+      "api": true
+    },
+    {
       "name": "LangSmith",
-      "url": "https://www.langchain.com/langsmith",
+      "url": "https://www.langchain.com/langsmith/observability",
       "category": "evaluation",
-      "description_en": "Framework-agnostic tracing, evaluation, testing, monitoring, and agent deployment platform.",
-      "description_ru": "Независимая от фреймворка платформа трассировки, оценки, тестирования и мониторинга агентов.",
+      "description_en": "Trace agent calls and compare test runs across frameworks. Self-hosting requires an enterprise agreement.",
+      "description_ru": "Трассировка вызовов агентов и сравнение результатов тестов. Установка на свой сервер доступна по корпоративному договору.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": true,
+      "api": true
+    },
+    {
+      "name": "Braintrust",
+      "url": "https://www.braintrust.dev/",
+      "category": "evaluation",
+      "description_en": "Evaluation, prompt experimentation, and production tracing platform for AI products.",
+      "description_ru": "Платформа для оценки, экспериментов с промптами и трассировки AI-продуктов в продакшене.",
       "access": "Free tier",
       "source": "Closed",
       "local": false,
@@ -548,21 +647,21 @@
     },
     {
       "name": "Arize Phoenix",
-      "url": "https://arize.com/docs/phoenix/",
+      "url": "https://arize.com/docs/phoenix",
       "category": "evaluation",
-      "description_en": "Open-source tracing and evaluation for LLM applications, agents, and retrieval systems.",
-      "description_ru": "Открытая трассировка и оценка LLM-приложений, агентов и систем извлечения.",
-      "access": "Open source",
-      "source": "Open",
+      "description_en": "Inspect agent traces and score retrieval results on a self-hosted server under the Elastic License 2.0.",
+      "description_ru": "Анализ шагов агента и оценка качества поиска на своём сервере. Лицензия Elastic License 2.0.",
+      "access": "Free",
+      "source": "Source available",
       "local": true,
       "api": true
     },
     {
       "name": "W&B Weave",
-      "url": "https://wandb.ai/site/weave",
+      "url": "https://wandb.ai/site/weave/",
       "category": "evaluation",
-      "description_en": "Tracing, evaluation, and iteration tools for AI applications and model pipelines.",
-      "description_ru": "Трассировка, оценка и итерационная разработка AI-приложений и модельных процессов.",
+      "description_en": "Weights & Biases (now part of CoreWeave) toolkit for tracing, evaluating, and iterating on AI applications.",
+      "description_ru": "Инструменты Weights & Biases (теперь в составе CoreWeave) для трассировки, оценки и доработки AI-приложений.",
       "access": "Free tier",
       "source": "Mixed",
       "local": true,
@@ -592,7 +691,7 @@
     },
     {
       "name": "Ragas",
-      "url": "https://ragas.io/",
+      "url": "https://www.ragas.io/",
       "category": "evaluation",
       "description_en": "Evaluation framework focused on retrieval pipelines and context-grounded AI applications.",
       "description_ru": "Фреймворк оценки конвейеров извлечения и AI-приложений, основанных на контексте.",
@@ -635,6 +734,28 @@
       "api": true
     },
     {
+      "name": "Gemini Image (Nano Banana)",
+      "url": "https://aistudio.google.com/docs/image-generation",
+      "category": "image",
+      "description_en": "Google's Gemini image models for generation and conversational editing in the Gemini app and API.",
+      "description_ru": "Модели изображений Gemini от Google для генерации и диалогового редактирования в приложении Gemini и через API.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": false,
+      "api": true
+    },
+    {
+      "name": "GPT Image",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "category": "image",
+      "description_en": "OpenAI image generation and editing models available in ChatGPT and the OpenAI API.",
+      "description_ru": "Модели генерации и редактирования изображений OpenAI в ChatGPT и OpenAI API.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": false,
+      "api": true
+    },
+    {
       "name": "Canva AI",
       "url": "https://www.canva.com/ai/",
       "category": "image",
@@ -669,10 +790,10 @@
     },
     {
       "name": "FLUX",
-      "url": "https://blackforestlabs.ai/",
+      "url": "https://bfl.ai/",
       "category": "image",
-      "description_en": "Black Forest Labs image models available through APIs and selected open weights.",
-      "description_ru": "Модели изображений Black Forest Labs через API и отдельные открытые веса.",
+      "description_en": "Generate and edit images through Black Forest Labs APIs or run selected FLUX models locally.",
+      "description_ru": "Создание и редактирование изображений через API Black Forest Labs. Некоторые модели FLUX можно запустить локально.",
       "access": "Mixed",
       "source": "Mixed",
       "local": true,
@@ -680,7 +801,7 @@
     },
     {
       "name": "ComfyUI",
-      "url": "https://www.comfy.org/",
+      "url": "https://comfy.org/",
       "category": "image",
       "description_en": "Node-based open workflow system for local image and generative media models.",
       "description_ru": "Открытая узловая система процессов для локальных моделей изображений и медиа.",
@@ -691,29 +812,18 @@
     },
     {
       "name": "Invoke",
-      "url": "https://invoke.ai/",
+      "url": "https://github.com/invoke-ai/InvokeAI",
       "category": "image",
-      "description_en": "Professional creative engine for controlled image generation, workflows, and team use.",
-      "description_ru": "Профессиональный движок управляемой генерации изображений, процессов и командной работы.",
+      "description_en": "Generate and refine images locally with layers, masks and reusable node workflows.",
+      "description_ru": "Локальная генерация и доработка изображений с помощью слоёв, масок и схем из узлов.",
       "access": "Open source",
-      "source": "Mixed",
+      "source": "Open",
       "local": true,
       "api": true
     },
     {
-      "name": "Sora",
-      "url": "https://openai.com/sora/",
-      "category": "video",
-      "description_en": "OpenAI video generation and editing for text, images, and visual storytelling.",
-      "description_ru": "Генерация и редактирование видео OpenAI по тексту и изображениям.",
-      "access": "Paid",
-      "source": "Closed",
-      "local": false,
-      "api": true
-    },
-    {
       "name": "Runway",
-      "url": "https://runwayml.com/",
+      "url": "https://runway.com/",
       "category": "video",
       "description_en": "Generative video platform with creation, transformation, editing, and production controls.",
       "description_ru": "Платформа генеративного видео с созданием, преобразованием, монтажом и production-контролем.",
@@ -746,7 +856,7 @@
     },
     {
       "name": "Kling AI",
-      "url": "https://klingai.com/",
+      "url": "https://kling.ai/",
       "category": "video",
       "description_en": "Text-to-video and image-to-video generation with consumer-friendly creative controls.",
       "description_ru": "Генерация видео из текста и изображений с понятными творческими настройками.",
@@ -772,7 +882,7 @@
       "category": "video",
       "description_en": "Enterprise avatar videos for training, onboarding, localization, and internal communication.",
       "description_ru": "Корпоративные видео с аватарами для обучения, адаптации, локализации и внутренних коммуникаций.",
-      "access": "Paid",
+      "access": "Free tier",
       "source": "Closed",
       "local": false,
       "api": true
@@ -797,7 +907,7 @@
       "access": "Free tier",
       "source": "Closed",
       "local": false,
-      "api": false
+      "api": true
     },
     {
       "name": "Suno",
@@ -805,17 +915,6 @@
       "category": "audio",
       "description_en": "Song generation from prompts with vocals, lyrics, arrangement, and style controls.",
       "description_ru": "Генерация песен по описанию с вокалом, текстом, аранжировкой и стилем.",
-      "access": "Free tier",
-      "source": "Closed",
-      "local": false,
-      "api": false
-    },
-    {
-      "name": "Udio",
-      "url": "https://www.udio.com/",
-      "category": "audio",
-      "description_en": "AI music creation and extension with prompting, remixing, and track controls.",
-      "description_ru": "Создание и продолжение музыки с промптами, ремиксами и настройками трека.",
       "access": "Free tier",
       "source": "Closed",
       "local": false,
@@ -833,8 +932,19 @@
       "api": true
     },
     {
+      "name": "AssemblyAI",
+      "url": "https://www.assemblyai.com/",
+      "category": "audio",
+      "description_en": "Speech-to-text and audio intelligence APIs for transcription, streaming, and speech understanding.",
+      "description_ru": "API распознавания речи и анализа аудио для транскрибации, потоковой обработки и понимания речи.",
+      "access": "Free tier",
+      "source": "Closed",
+      "local": false,
+      "api": true
+    },
+    {
       "name": "Cartesia",
-      "url": "https://cartesia.ai/",
+      "url": "https://www.cartesia.ai/",
       "category": "audio",
       "description_en": "Real-time voice generation infrastructure for responsive conversational applications.",
       "description_ru": "Инфраструктура генерации голоса в реальном времени для разговорных приложений.",
@@ -855,8 +965,19 @@
       "api": true
     },
     {
+      "name": "whisper.cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "category": "audio",
+      "description_en": "Transcribe recordings offline on a CPU or GPU with a command-line tool or an embedded C API.",
+      "description_ru": "Расшифровка записей без интернета на CPU или GPU из командной строки или через C API.",
+      "access": "Open source",
+      "source": "Open",
+      "local": true,
+      "api": true
+    },
+    {
       "name": "OpenAI API",
-      "url": "https://platform.openai.com/docs/overview",
+      "url": "https://developers.openai.com/api/docs",
       "category": "platforms",
       "description_en": "Developer platform for text, reasoning, multimodal, realtime, image, audio, and agent APIs.",
       "description_ru": "Платформа API для текста, рассуждений, мультимодальности, realtime, изображений, аудио и агентов.",
@@ -867,7 +988,7 @@
     },
     {
       "name": "Anthropic API",
-      "url": "https://docs.anthropic.com/en/api/getting-started",
+      "url": "https://platform.claude.com/docs/en/api/overview",
       "category": "platforms",
       "description_en": "Claude model API with tool use, prompt caching, batches, and enterprise controls.",
       "description_ru": "API моделей Claude с инструментами, кешированием промптов, пакетами и корпоративным контролем.",
@@ -888,11 +1009,44 @@
       "api": true
     },
     {
-      "name": "Mistral AI La Plateforme",
-      "url": "https://docs.mistral.ai/getting-started/platform-overview/",
+      "name": "Google Cloud Gemini platform",
+      "url": "https://cloud.google.com/gemini/platform",
       "category": "platforms",
-      "description_en": "Mistral model APIs for text, coding, documents, embeddings, and agents.",
-      "description_ru": "API моделей Mistral для текста, кода, документов, эмбеддингов и агентов.",
+      "description_en": "Google Cloud service for deploying models and agents with enterprise controls, formerly Vertex AI.",
+      "description_ru": "Облачная платформа Google для развёртывания моделей и агентов с управлением доступом. Ранее Vertex AI.",
+      "access": "Usage-based",
+      "source": "Closed",
+      "local": false,
+      "api": true
+    },
+    {
+      "name": "Amazon Bedrock",
+      "url": "https://aws.amazon.com/bedrock/",
+      "category": "platforms",
+      "description_en": "AWS service for accessing foundation models from many providers with agents, guardrails, and knowledge bases.",
+      "description_ru": "Сервис AWS для доступа к моделям разных провайдеров с агентами, ограничителями и базами знаний.",
+      "access": "Usage-based",
+      "source": "Closed",
+      "local": false,
+      "api": true
+    },
+    {
+      "name": "Mistral Studio",
+      "url": "https://docs.mistral.ai/studio/",
+      "category": "platforms",
+      "description_en": "Mistral's developer console and API (formerly La Plateforme) for models, agents, evaluations, and usage monitoring.",
+      "description_ru": "Консоль разработчика и API Mistral (ранее La Plateforme) для моделей, агентов, оценок и мониторинга использования.",
+      "access": "Usage-based",
+      "source": "Mixed",
+      "local": false,
+      "api": true
+    },
+    {
+      "name": "DeepSeek API",
+      "url": "https://api-docs.deepseek.com/",
+      "category": "platforms",
+      "description_en": "Integrate DeepSeek models into chat applications and switch between thinking and non-thinking modes.",
+      "description_ru": "Подключение моделей DeepSeek к чатам и выбор режима с рассуждением или без него.",
       "access": "Usage-based",
       "source": "Mixed",
       "local": false,
@@ -940,6 +1094,17 @@
       "access": "Mixed",
       "source": "Closed",
       "local": false,
+      "api": true
+    },
+    {
+      "name": "LiteLLM",
+      "url": "https://github.com/BerriAI/litellm",
+      "category": "platforms",
+      "description_en": "Route requests across model providers, track costs and set fallback models through a self-hosted gateway.",
+      "description_ru": "Единый шлюз на своём сервере для маршрутизации запросов, учёта расходов и переключения на резервную модель.",
+      "access": "Open source",
+      "source": "Mixed",
+      "local": true,
       "api": true
     },
     {

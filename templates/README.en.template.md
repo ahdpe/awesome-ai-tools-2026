@@ -2,11 +2,11 @@
 
 # Awesome AI Tools 2026
 
-**A curated, practical guide to AI tools that are genuinely useful in 2026.**
+**Compare AI tools by task, cost, source availability, local use and API support.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Tools](https://img.shields.io/badge/tools-{{TOOL_COUNT}}-2ea44f)](#catalog)
-[![Last updated](https://img.shields.io/badge/last%20updated-{{LAST_UPDATED_BADGE}}-0969da)](#maintenance)
+[![Last updated](https://img.shields.io/badge/updated-{{LAST_UPDATED_BADGE}}-0969da)](#maintenance)
 [![Stars](https://img.shields.io/github/stars/ahdpe/awesome-ai-tools-2026?style=flat&logo=github)](https://github.com/ahdpe/awesome-ai-tools-2026/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -17,24 +17,33 @@
   <strong>English</strong> · <a href="README.ru.md">Русская версия</a>
 </p>
 
-> {{TOOL_COUNT}} tools across {{CATEGORY_COUNT}} categories. Every entry links to an official project or product page. No affiliate links and no paid placement.
-
-This is a selective guide, not a dump of every product with “AI” in its name. It is designed to help people quickly find a sensible starting point and understand the tradeoffs before opening ten tabs.
+> **{{TOOL_COUNT}} tools · {{CATEGORY_COUNT}} categories** · [Browse by category](#browse-the-catalog) · [What changed](CHANGELOG.md) · [JSON](data/tools.json)
 
 ## Start here
 
-These are useful starting points, not universal winners:
+| Task | Where to start | When to pick another tool |
+|---|---|---|
+| Research a question | [[Perplexity]] for a web search with citations | [[Elicit]] for academic papers or [[Gemini Notebook]] for sources you select |
+| Write or revise a draft | [[ChatGPT]] for a first draft from notes | [[Claude]] for a long document or [[Gemini]] for work in Google apps |
+| Change a codebase | [[Cursor]] for editing in an IDE | [[OpenAI Codex]] for parallel tasks or [[OpenCode]] for a local model |
+| Run a model locally | [[LM Studio]] for a desktop interface | [[Ollama]] for scripts or [[vLLM]] to serve multiple users |
+| Build a searchable archive | [[Docling]] to extract text and tables from PDFs | [[Firecrawl]] for web pages or [[whisper.cpp]] for recordings |
+| Automate a workflow | [[n8n]] to connect apps visually | [[LangGraph]] for branching logic in code or [[Browser Use]] for browser steps |
+| Test an AI feature | [[Promptfoo]] to compare outputs before release | [[Langfuse]] to investigate individual requests after release |
+| Produce media | [[ComfyUI]] for local image workflows | [[Runway]] for video or [[ElevenLabs]] for narration |
+| Connect multiple models | [[OpenRouter]] for a hosted API | [[LiteLLM]] to run your own gateway and track costs |
 
-| I want to... | Start with... |
-|---|---|
-| Use a general AI assistant | [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/) |
-| Research with visible sources | [Perplexity](https://www.perplexity.ai/), [NotebookLM](https://notebooklm.google.com/) |
-| Work with a codebase | [GitHub Copilot](https://github.com/features/copilot), [Cursor](https://www.cursor.com/), [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview), [OpenAI Codex](https://openai.com/codex/) |
-| Build an AI agent | [LangGraph](https://www.langchain.com/langgraph), [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/), [PydanticAI](https://ai.pydantic.dev/) |
-| Run models privately | [Ollama](https://ollama.com/), [LM Studio](https://lmstudio.ai/), [Open WebUI](https://openwebui.com/) |
-| Build retrieval or RAG | [Qdrant](https://qdrant.tech/), [pgvector](https://github.com/pgvector/pgvector), [Firecrawl](https://www.firecrawl.dev/) |
-| Evaluate an LLM application | [Langfuse](https://langfuse.com/), [Arize Phoenix](https://arize.com/docs/phoenix/), [Promptfoo](https://www.promptfoo.dev/) |
-| Create visual or audio media | [Midjourney](https://www.midjourney.com/), [Runway](https://runwayml.com/), [ElevenLabs](https://elevenlabs.io/) |
+<details>
+<summary><strong>Example project · Search meeting recordings and PDFs on your own machine</strong></summary>
+
+1. Transcribe recordings with [[whisper.cpp]]. Keep each timestamp and file name.
+2. Extract text and tables with [[Docling]]. Keep the page number with each passage.
+3. Create local embeddings with [[Ollama]] and store them alongside the source references in PostgreSQL with [[pgvector]].
+4. Retrieve relevant passages for each question. Ask a local model to cite the page or timestamp, then check the original.
+
+Download the models first. Select local providers for transcription, embeddings and answers before processing private files.
+
+</details>
 
 ## Browse the catalog
 
@@ -51,7 +60,7 @@ These are useful starting points, not universal winners:
 - **Access** describes the easiest entry point, not every pricing plan. Pricing changes often; verify it on the official site.
 - **Source** is `Open`, `Closed`, `Mixed`, or `Source available`. `Mixed` usually means an open client or model exists alongside proprietary hosted services.
 - **Local** means a meaningful part of the tool or model can run on your own hardware. A desktop client that only calls a cloud model is not counted as local.
-- **API** means there is a documented developer API or SDK, not merely an unofficial integration.
+- **API** indicates an official API or SDK. Access may require a separate paid or business plan.
 
 ## Selection criteria
 
@@ -63,7 +72,7 @@ An entry should:
 4. Offer distinct value instead of duplicating a stronger entry.
 5. Describe access and openness without promotional claims.
 
-We deliberately exclude abandoned projects, thin wrappers with no meaningful differentiation, affiliate links, undisclosed sponsored placement, and tools whose primary purpose is harmful or deceptive activity.
+We accept no paid placement. We exclude abandoned projects, thin wrappers with no meaningful differentiation, affiliate links, undisclosed sponsored placement, and tools whose primary purpose is harmful or deceptive activity.
 
 ## Contributing
 
@@ -75,7 +84,7 @@ The catalog is generated from [`data/tools.json`](data/tools.json). Do not edit 
 
 ## Maintenance
 
-Last reviewed: **{{LAST_UPDATED}}**.
+Updated on **{{LAST_UPDATED}}**. [View the changelog](CHANGELOG.md).
 
 - Structured data and both language versions are checked in CI.
 - Links are checked on pull requests and on a weekly schedule.
