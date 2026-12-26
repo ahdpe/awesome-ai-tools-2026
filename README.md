@@ -104,7 +104,8 @@ SDKs and platforms for tool use, orchestration, durable workflows, and multi-age
 | **[Microsoft AutoGen](https://microsoft.github.io/autogen/stable/)** | Event-driven framework for conversational and scalable multi-agent applications. | Open source | Open | Yes | Yes |
 | **[PydanticAI](https://ai.pydantic.dev/)** | Typed Python agent framework with structured outputs, tools, validation, and model portability. | Open source | Open | Yes | Yes |
 | **[Dify](https://dify.ai/)** | Visual platform for AI workflows, RAG applications, agents, and model operations. | Free tier | Source available | Yes | Yes |
-
+- [Hadj Studio Automation Audit Suite](https://apify.com/hadj_studio/hadj-studio-automation-audit-suite) — Remote MCP Server & 5 live Apify Actors for Supabase RLS security, Shopify GMC SEO/Schema, HubSpot/GHL CRM lead sync, and n8n workflow audits ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
+- 
 <a id="local"></a>
 
 ### Local AI & Inference
